@@ -1,4 +1,4 @@
-This tutorial shows you how to setup Redis and Mongo in Docker with Portainer.
+This tutorial shows uses Docker with Portainer to setup Redis and Mongo, but you can install with any other way. 
 
 ## Installation
 1. Install [Docker](https://www.docker.com/).<br>
@@ -36,3 +36,4 @@ This tutorial shows you how to setup Redis and Mongo in Docker with Portainer.
     ```shell script
     java -jar smoothie-web.jar # add --debug flag to debug
     ```
+#### Go to http://localhost:8080/ to use smoothie-web.
