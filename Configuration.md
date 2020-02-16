@@ -1,5 +1,3 @@
-## Configuration
-
 > These instructions will walk you through a local deployment for development/testing purposes using Docker & Portainer.
 
 You'll want to setup [smoothie-runner](https://github.com/BayviewComputerClub/smoothie-runner).
