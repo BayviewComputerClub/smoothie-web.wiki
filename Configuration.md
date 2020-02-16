@@ -1,6 +1,6 @@
 ## Configuration
 
-> These instructions will walk you through a local deployment for development/testing purposes using Docker.
+> These instructions will walk you through a local deployment for development/testing purposes using Docker & Portainer.
 
 You'll want to setup [smoothie-runner](https://github.com/BayviewComputerClub/smoothie-runner).
 1. Either use the [Docker Hub image](https://hub.docker.com/r/espidev/smoothie-runner) or build it from source:
