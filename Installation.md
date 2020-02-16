@@ -15,3 +15,24 @@ This tutorial shows you how to setup Redis and Mongo in Docker with Portainer.
 7. Give the container a name if you'd like, and click `Show advanced options`. Under `Port mapping`, copy the port from `container` to `host`.
 8. Leave everything else as-is unless you know what you're doing, and deploy the container.
 9. Repeat 6-8 for Redis.
+
+### Build from source
+1. Install gradle, and in a terminal, run:
+    ```shell script
+    gradle wrapper
+    ```
+2. Clone smoothie and run it:
+    ```shell script
+    git clone https://github.com/BayviewComputerClub/smoothie-web.git
+    cd smoothie-web
+    chmod +x run.sh
+    ./run.sh # If debugging use ./run.sh --debug
+    ```
+
+### Use precompiled JAR
+1. [Download the JAR :coffee:](https://github.com/BayviewComputerClub/smoothie-web/actions?query=workflow%3A%22Smoothie-Web+JAR+Build%22)
+2. If you want, make an `application.properties` file in the same folder as the JAR. See [application.properties](#applicationproperties) below.
+3. Run the JAR. You can use the command:
+    ```shell script
+    java -jar smoothie-web.jar # add --debug flag to debug
+    ```
